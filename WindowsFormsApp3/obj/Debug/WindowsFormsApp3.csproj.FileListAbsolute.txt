@@ -1,0 +1,11 @@
+C:\Archivos TDS\Programacion\WindowsForms\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.csproj.AssemblyReference.cache
+C:\Archivos TDS\Programacion\WindowsForms\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.Form1.resources
+C:\Archivos TDS\Programacion\WindowsForms\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.Properties.Resources.resources
+C:\Archivos TDS\Programacion\WindowsForms\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.csproj.GenerateResource.cache
+C:\Archivos TDS\Programacion\WindowsForms\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.csproj.CoreCompileInputs.cache
+C:\Archivos TDS\Programacion\WindowsForms\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.exe.config
+C:\Archivos TDS\Programacion\WindowsForms\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.exe
+C:\Archivos TDS\Programacion\WindowsForms\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.pdb
+C:\Archivos TDS\Programacion\WindowsForms\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.exe
+C:\Archivos TDS\Programacion\WindowsForms\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.pdb
+C:\Archivos TDS\Programacion\WindowsForms\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.exe.config
